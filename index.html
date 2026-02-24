@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Anshu 💕</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  overflow:hidden;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:12px;
+  background:#ff1493;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#ff69b4;
+}
+
+/* kiss page */
+#kissPage{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:black;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+.kiss{
+  font-size:120px;
+  animation:zoom 1.2s infinite alternate;
+}
+
+@keyframes zoom{
+  from{transform:scale(1);}
+  to{transform:scale(1.4);}
+}
+
+.text{
+  color:white;
+  font-size:28px;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Anshu Gupta 😍</h1>
+  <p>Drama queen ho 😜 but meri ho ❤️</p>
+  <p>Next page me tumhare liye surprise hai 😌</p>
+
+  <button onclick="openKiss()">Click karo 💕</button>
+</div>
+
+<!-- Kiss Page -->
+<div id="kissPage">
+  <div class="kiss">💋</div>
+  <div class="text">I Love You Anshu ❤️</div>
+</div>
+
+<!-- Sound -->
+<audio id="kissSound">
+  <source src="https://www.fesliyanstudios.com/play-mp3/4387" type="audio/mp3">
+</audio>
+
+<script>
+function openKiss(){
+  document.getElementById("kissPage").style.display="flex";
+  document.getElementById("kissSound").play();
+}
+</script>
+
+</body>
+</html>
